@@ -1,4 +1,4 @@
-Welcome to the Milena_CO550 wiki!
+
 # CO550 Web Applications Wiki Home Page: 
 # Student Name: Milena Michalska ID: 22143664
 ## Course: BSc  (Hons) Computing and Web Development
