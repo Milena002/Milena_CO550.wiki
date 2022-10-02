@@ -40,8 +40,8 @@ With PHP and MySQL it's easier to build a login system and with this solution Us
     public ActionResult Details(int? id)
 }
 ```
-
-[INSERT ANSWER HERE]
+In the following method declared question mark(?) means that the value type in question is a nullable type. 
+ Nullable types are instances of the System.
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
