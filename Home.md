@@ -1,1 +1,11 @@
 Welcome to the Milena_CO550 wiki!
+# CO550 Web Applications Wiki Home Page: 
+# Student Name: Milena Michalska ID: 22143664
+## Course: BSc  (Hons) Computing and Web Development
+I'm interestig in computer science, especially the visual part of it (Front-end).🎨👩‍💻
+## CO550 Lesson : Thu 1:00pm Derek
+1. [Logbook 1 ](https://github.com/Milena002/Milena_CO550/wiki/Lookbook-1)   
+2. [Logbook 2 ]()   
+3. [Logbook 3 ]()   
+4. [Logbook 4 ]()
+5. [Logbook 5 ]()
