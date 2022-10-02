@@ -8,11 +8,14 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+1. Git is a free and open source distributed version control system, which was designed to handle small and very large projects.
+2. Commit - this command is used to save your changes to the local repository.
+   Push - this command used to upload local repository content to a remote repository.
+   Pull - used to fetch and download content from a remote repository and immediately update the local repository to match that content.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
-
-[INSERT ANSWER HERE]
+Minification is the process of minimizing code (removing unnecessary data)  and markup in the web pages and script files.
+ It is useful, because reduce load times and bandwidth usage on websites; also improves website speed. 
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
