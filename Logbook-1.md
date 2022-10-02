@@ -10,24 +10,28 @@
 
 ## Answers:
 
-1. Git is a free and open source distributed version control system, which was designed to handle small and very large projects.
-2. Commit - this command is used to save your changes to the local repository.
- #### Push - this command used to upload local repository content to a remote repository.
-   Pull - used to fetch and download content from a remote repository and immediately update the local repository to match that content.
+************____1. Git is a free and open-source distributed version control system, which was designed to handle small and very large projects.____************
+************____2. *  Commit - this command is used to save your changes to the local repository.____************
+   ************____* Push - this command is used to upload local repository content to a remote repository.____************
+   ************____* Pull - used to fetch and download content from a remote repository and immediately update the local repository to match that content.____************
+************____3. The git clone command is used to create a copy of a specific repository or branch within a repository.____************
+************____4. Git branching allows developers to diverge from the production version of code to fix a bug or add a feature.____************
+************____5. A pull request is an event in Git where a contributor asks a maintainer of a Git repository to review code they want to merge into a project.____************
+************____6.  An Issue in Git let us track our work on GitHub, where development happens. ____************
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 Minification is the process of minimizing code (removing unnecessary data)  and markup in the web pages and script files.
- It is useful, because reduce load times and bandwidth usage on websites; also improves website speed. 
+ It is useful because it reduces load times and bandwidth usage on websites; also improves website speed. 
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
-
-[INSERT ANSWER HERE]
+Bootstrap is a free, open-source front-end development framework for the creation of websites and web apps. Bootstrap is useful for
+building web interface layouts because it is a flexible and helpful tool for developers. Bootstrap is also working on every browser, so that's also advantageous to use it. With Bootstrap we can also structure a website in an easy way(which allows you to leverage their grid system) without needing to know about floats or the oddities therein. Bootstrap is based on 12 grid system. 
 
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+With PHP and MySQL it's easier to build a login system. 
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
