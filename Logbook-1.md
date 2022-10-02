@@ -10,14 +10,14 @@
 
 ## Answers:
 
-************____1. Git is a free and open-source distributed version control system, which was designed to handle small and very large projects.____************
-************____2. *  Commit - this command is used to save your changes to the local repository.____************
-   ************____* Push - this command is used to upload local repository content to a remote repository.____************
-   ************____* Pull - used to fetch and download content from a remote repository and immediately update the local repository to match that content.____************
-************____3. The git clone command is used to create a copy of a specific repository or branch within a repository.____************
-************____4. Git branching allows developers to diverge from the production version of code to fix a bug or add a feature.____************
-************____5. A pull request is an event in Git where a contributor asks a maintainer of a Git repository to review code they want to merge into a project.____************
-************____6.  An Issue in Git let us track our work on GitHub, where development happens. ____************
+1. Git is a free and open-source distributed version control system, which was designed to handle small and very large projects.
+2. * Commit - this command is used to save your changes to the local repository.
+   * Push - this command is used to upload local repository content to a remote repository.
+   * Pull - used to fetch and download content from a remote repository and immediately update the local repository to match that content.
+3. The git clone command is used to create a copy of a specific repository or branch within a repository.
+4. Git branching allows developers to diverge from the production version of code to fix a bug or add a feature.
+5. A pull request is an event in Git where a contributor asks a maintainer of a Git repository to review code they want to merge into a project.
+6.  An Issue in Git let us track our work on GitHub, where development happens.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 Minification is the process of minimizing code (removing unnecessary data)  and markup in the web pages and script files.
@@ -30,8 +30,8 @@ building web interface layouts because it is a flexible and helpful tool for dev
 
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
-
-With PHP and MySQL it's easier to build a login system. 
+Nowadays almost every website provides Registration and login functionality. 
+With PHP and MySQL it's easier to build a login system and with this solution User Registration and Login is more standardized. 
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
