@@ -6,5 +6,5 @@
 1. [Logbook 1 ](https://github.com/Milena002/Milena_CO550/wiki/Lookbook-1)   
 2. [Logbook 2 ](https://github.com/Milena002/Milena_CO550/wiki/Logbook-2)   
 3. [Logbook 3 ](https://github.com/Milena002/Milena_CO550/wiki/Logbook-3)   
-4. [Logbook 4 ]()
-5. [Logbook 5 ]()
+4. [Logbook 4 ](https://github.com/Milena002/Milena_CO550/wiki/Logbook-4)
+5. [Logbook 5 ](https://github.com/Milena002/Milena_CO550/wiki/Logbook-5)
