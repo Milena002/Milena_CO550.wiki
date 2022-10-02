@@ -5,6 +5,6 @@
 ## CO550 Lesson : Thu 1:00pm Derek
 1. [Logbook 1 ](https://github.com/Milena002/Milena_CO550/wiki/Lookbook-1)   
 2. [Logbook 2 ](https://github.com/Milena002/Milena_CO550/wiki/Logbook-2)   
-3. [Logbook 3 ]()   
+3. [Logbook 3 ](https://github.com/Milena002/Milena_CO550/wiki/Logbook-3)   
 4. [Logbook 4 ]()
 5. [Logbook 5 ]()
