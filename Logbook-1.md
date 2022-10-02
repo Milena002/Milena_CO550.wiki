@@ -12,7 +12,7 @@
 
 1. Git is a free and open source distributed version control system, which was designed to handle small and very large projects.
 2. Commit - this command is used to save your changes to the local repository.
-   Push - this command used to upload local repository content to a remote repository.
+ ####Push - this command used to upload local repository content to a remote repository.
    Pull - used to fetch and download content from a remote repository and immediately update the local repository to match that content.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
