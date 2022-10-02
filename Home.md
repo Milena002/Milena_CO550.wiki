@@ -1,5 +1,5 @@
-
-# CO550 Web Applications Wiki Home Page: 
+# Welcome to CO550 Web Applications! 
+# Home Page: 
 # Student Name: Milena Michalska ID: 22143664
 ## Course: BSc  (Hons) Computing and Web Development
 I'm interestig in computer science, especially the visual part of it (Front-end).🎨👩‍💻
