@@ -49,10 +49,19 @@ In the following method declared question mark(?) means that the value type in q
 2. Razor syntax, Using C# mixed with html in your Views/Pages?
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
+### Answers:
 
 1. The model-view-controller (MVC) design pattern specifies that an application consist of a data model, presentation information, and control information. The pattern requires that each of these be separated into different objects.
 * The model (for example, the data information) contains only the pure application data; it contains no logic describing how to present the data to a user.
 
 * The view (for example, the presentation information) presents the model's data to the user. The view knows how to access the model's data, but it does not know what this data means or what the user can do to manipulate it.
 
+When an @ symbol is followed by a [Razor reserved keyword](https://learn.microsoft.com/en-us/aspnet/core/mvc/views/razor?view=aspnetcore-6.0#razor-reserved-keywords), it transitions into Razor-specific markup. Otherwise, it transitions into plain HTML.
 * Finally, the controller (for example, the control information) exists between the view and the model. It listens to events triggered by the view (or another external source) and executes the appropriate reaction to these events. In most cases, the reaction is to call a method on the model. Since the view and the model are connected through a notification mechanism, the result of this action is then automatically reflected in the view.
+
+2. Razor is a markup syntax that let us embed server-based code (Visual Basic and C#) into web pages.Razor supports C# and uses the @ symbol to transition from HTML to C#. Razor evaluates C# expressions and renders them in the HTML output. Razor supports C# and uses the @ symbol to transition from HTML to C#. Razor evaluates C# expressions and renders them in the HTML output.
+
+When an @ symbol is followed by a Razor reserved keyword, it transitions into Razor-specific markup. Otherwise, it transitions into plain HTML.
+
+3. MVVM(Model, View ViewModel) pattern is applied to applications where the presentation and model share the same layer. A main feature of MVVM is that the view is updated automatically to reflect changes to the underlying model.
+4.Dependency injection is a definition of providing the objects that an object needs (its dependencies) instead of having it construct them itself. It's a very useful technique for testing, since it allows dependencies to be mocked or stubbed out.
