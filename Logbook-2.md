@@ -11,7 +11,8 @@ is entered.
 
 ### Screenshots:
 ![screenshot](https://github.com/Milena002/co550web/blob/main/app1/app1/images/app1_screenshot2.png)
-
+![screenshot2](https://github.com/Milena002/co550web/blob/main/app1/app1/images/app1_screenshot3.png)
+![screenshot3](https://github.com/Milena002/co550web/blob/main/app1/app1/images/app1_screenshot4.png)
 
 ## Task 2 (4 marks)
 
