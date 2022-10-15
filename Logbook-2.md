@@ -18,17 +18,20 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+### Link to my GitHub:
+https://github.com/Milena002/co550web/tree/main/app2/app02
+### Screenshots:
+![screenshot4](https://github.com/Milena002/co550web/blob/main/app2/app02/app02/images/screen1.png)
+![screenshot5](https://github.com/Milena002/co550web/blob/main/app2/app02/app02/images/screen2.png)
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
-## Question 3 (2 markS)
 
-Explain the difference between client-side code and server-side code.
+## Question 3 (2 marks)
 
-[INSERT ANSWER HERE]
+Explain the difference between client-side code and server-side code. The main difference between client-side and server-side development is the type where the code is running.  In client-side development, the code runs on the client's or user's device. In server-side development, the code runs through a server. Both of these have positive and negative aspects, for example, client-side code is probably not as well secured as server-side code, but on the other hand server-side needs more time for implementation. 
+
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
+Database in web applications is really important, because it's needed for storing or retrieving data, processing transactions, or various machine learning calculations. 
 
-[INSERT ANSWER HERE]
