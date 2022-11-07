@@ -9,6 +9,7 @@ Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
 Provide suitable evidence in the form of screenshots that you have:
 
 1. Successfully created a Razor Pages App
+![photo](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot1.png)
 2. Added a model
 3. Scaffolded the model 
 4. Added your 3 favourite movies
