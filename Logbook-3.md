@@ -11,7 +11,10 @@ Provide suitable evidence in the form of screenshots that you have:
 1. Successfully created a Razor Pages App
 ![photo](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot1.png)
 2. Added a model
+![photo1](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot3.png)
 3. Scaffolded the model 
+![photo2](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot4.png)
+![photo3](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot2.png)
 4. Added your 3 favourite movies
 
 Screenshot your code and working UI where appropriate
