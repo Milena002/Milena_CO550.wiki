@@ -18,11 +18,14 @@ Provide suitable evidence in the form of screenshots that you have:
 ![photo3](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot2.png)
 
 4. Added your 3 favourite movies
-
+![PHOTO5](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot6.png)
 Screenshot your code and working UI where appropriate
+![PHOTO6](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot7.png)
+Screenshots which include my name and student ID:
+![PHOTO7](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot8.png)
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Milena002/co550web/tree/main/RazorPagesMovie)
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/RazorPagesMovie)
+
 
  
 ## Task 2 MVC Movies (8 Marks)
