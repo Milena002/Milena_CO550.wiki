@@ -22,7 +22,7 @@ Provide suitable evidence in the form of screenshots that you have:
 ### 4. Added your 3 favourite movies
 ### Screenshot your code and working UI where appropriate
 ![PHOTO6](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot7.png)
-Screenshots which include my name and student ID:
+### Screenshots which include my name and student ID:
 ![PHOTO7](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot8.png)
 
 [ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/RazorPagesMovie)
