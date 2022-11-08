@@ -16,10 +16,11 @@ Provide suitable evidence in the form of screenshots that you have:
 ![photo2](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot4.png)
 ![photo4](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot5.png)
 ![photo3](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot2.png)
- Step3:
+ *Step3:
+
 ![PHOTO5](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot6.png)
 4. Added your 3 favourite movies
-Screenshot your code and working UI where appropriate
+### Screenshot your code and working UI where appropriate
 ![PHOTO6](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot7.png)
 Screenshots which include my name and student ID:
 ![PHOTO7](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot8.png)
