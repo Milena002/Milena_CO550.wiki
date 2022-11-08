@@ -14,8 +14,9 @@ Provide suitable evidence in the form of screenshots that you have:
 ![photo1](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot3.png)
 3. Scaffolded the model 
 ![photo2](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot4.png)
-![photo3](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot2.png)
 ![photo4](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot5.png)
+![photo3](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot2.png)
+
 4. Added your 3 favourite movies
 
 Screenshot your code and working UI where appropriate
