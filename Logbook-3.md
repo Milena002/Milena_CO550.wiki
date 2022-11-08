@@ -8,18 +8,18 @@ Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
 
 Provide suitable evidence in the form of screenshots that you have:
 
-1. Successfully created a Razor Pages App
+### 1. Successfully created a Razor Pages App
 ![photo](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot1.png)
-2. Added a model
+### 2. Added a model
 ![photo1](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot3.png)
-3. Scaffolded the model 
+### 3. Scaffolded the model 
 ![photo2](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot4.png)
 ![photo4](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot5.png)
 ![photo3](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot2.png)
  *Step3:
 
 ![PHOTO5](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot6.png)
-4. Added your 3 favourite movies
+### 4. Added your 3 favourite movies
 ### Screenshot your code and working UI where appropriate
 ![PHOTO6](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot7.png)
 Screenshots which include my name and student ID:
