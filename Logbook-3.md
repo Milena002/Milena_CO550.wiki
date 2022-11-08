@@ -21,7 +21,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Milena002/co550web/tree/main/RazorPagesMovie)
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
  
