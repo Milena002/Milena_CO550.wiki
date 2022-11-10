@@ -37,15 +37,18 @@ Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 
 Provide suitable evidence in the form of screenshots that you have:
 1. Created an MVC App
+![photo1] (https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen1.png)
 2. Added and model
+![photo1a](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen8.png)
 3. Scaffolded a model
+![photo2](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen2.png)
+![photo3](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen3.png)
 4. Added your three favourite movies
-
-Screenshot your code and working UI where appropriate
-
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
-
+![photo6](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen6.png)
+![photo8](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen7.png)
+### Screenshots which include my name:
+![PHOTO7](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen5.png)
+[ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/MvcMovie)
 ## Task 3 Razor Pages Contoso (10 marks)
 
 Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
