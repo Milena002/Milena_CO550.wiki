@@ -25,7 +25,7 @@ Provide suitable evidence in the form of screenshots that you have:
 ## Screenshots which include my name and student ID:
 ![PHOTO7](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot8.png)
 
-[ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/RazorPagesMovie)
+#[ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/RazorPagesMovie)
 
 
  
@@ -36,14 +36,14 @@ Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 [ASP.NET Core 6.0 MVC Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-6.0&tabs=visual-studio)     
 
 Provide suitable evidence in the form of screenshots that you have:
-1. Created an MVC App
+## 1. Created an MVC App
 ![photo1] (https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen1.png)
-2. Added and model
+## 2. Added and model
 ![photo1a](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen8.png)
-3. Scaffolded a model
+## 3. Scaffolded a model
 ![photo2](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen2.png)
 ![photo3](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen3.png)
-4. Added your three favourite movies
+## 4. Added your three favourite movies
 ![photo6](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen6.png)
 ![photo8](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen7.png)
 ## Screenshots which include my name:
