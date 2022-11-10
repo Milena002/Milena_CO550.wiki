@@ -1,6 +1,6 @@
 # CO550 LogBook 3 (20%)
 
-## Task 1 Razor Pages Movies (8 Marks)
+# Task 1 Razor Pages Movies (8 Marks)
 
 Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
 
@@ -29,7 +29,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 
  
-## Task 2 MVC Movies (8 Marks)
+# Task 2 MVC Movies (8 Marks)
 
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 
@@ -49,7 +49,7 @@ Provide suitable evidence in the form of screenshots that you have:
 ## Screenshots which include my name:
 ![PHOTO7](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen5.png)
 [ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/MvcMovie)
-## Task 3 Razor Pages Contoso (10 marks)
+# Task 3 Razor Pages Contoso (10 marks)
 
 Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
 
@@ -68,7 +68,7 @@ Screenshot your code and working UI where appropriate
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
-## Task 4 MVC Contoso (10 marks)
+# Task 4 MVC Contoso (10 marks)
 
 Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
 
@@ -87,13 +87,13 @@ Screenshot your code and working UI where appropriate
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
-## Question 5 (1 mark)
+# Question 5 (1 mark)
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
 [INSERT ANSWER HERE]
 
-## Question 6 (6 marks)
+# Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
 - Database First
@@ -104,7 +104,7 @@ Research the following concepts and explain in your own words what they are and 
 
 [INSERT ANSWER HERE]
 
-## Question 7 (2 mark): 
+# Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
