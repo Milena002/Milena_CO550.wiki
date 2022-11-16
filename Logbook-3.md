@@ -8,21 +8,21 @@ Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
 
 Provide suitable evidence in the form of screenshots that you have:
 
-## 1.Successfully created a Razor Pages App
+ 1.Successfully created a Razor Pages App
 ![photo](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot1.png)
-## 2. Added a model
+ 2. Added a model
 ![photo1](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot3.png)
-## 3. Scaffolded the model 
+ 3. Scaffolded the model 
 ![photo2](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot4.png)
 ![photo4](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot5.png)
 ![photo3](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot2.png)
  *Step3:
 
 ![PHOTO5](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot6.png)
-## 4. Added your 3 favourite movies
-## Screenshot your code and working UI where appropriate
+ 4. Added your 3 favourite movies
+ Screenshot your code and working UI where appropriate
 ![PHOTO6](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot7.png)
-## Screenshots which include my name and student ID:
+ Screenshots which include my name and student ID:
 ![PHOTO7](https://github.com/Milena002/co550web/blob/main/RazorPagesMovie/RazorPagesMovie/images/screenshot8.png)
 
 [ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/RazorPagesMovie)
@@ -36,17 +36,17 @@ Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 [ASP.NET Core 6.0 MVC Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-6.0&tabs=visual-studio)     
 
 Provide suitable evidence in the form of screenshots that you have:
-## 1. Created an MVC App
+ 1. Created an MVC App
 ![photo1](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen1.png)
-## 2. Added and model
+ 2. Added and model
 ![photo1a](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen8.png)
-## 3. Scaffolded a model
+ 3. Scaffolded a model
 ![photo2](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen2.png)
 ![photo3](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen3.png)
-## 4. Added your three favourite movies
+4. Added your three favourite movies
 ![photo6](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen6.png)
 ![photo8](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen7.png)
-## Screenshots which include my name:
+ Screenshots which include my name:
 ![PHOTO7](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen5.png)
 [ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/MvcMovie)
 # Task 3 Razor Pages Contoso (10 marks)
@@ -56,18 +56,18 @@ Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
 [ASP.NET Core 6.0 Razor Pages Contoso Tutorial ](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/intro?view=aspnetcore-6.0&tabs=visual-studio)
 
 Provide suitable evidence in the form of screenshots that you have:
-## 5. Successfully setup the ASP.NET core web app
+ 5. Successfully setup the ASP.NET core web app
 ![photo13](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen1.png)
-## 6. Configured a model
+ 6. Configured a model
 ![photo2](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen2.png)
-## 7. Scaffolded the model 
+ 7. Scaffolded the model 
 ![photo3](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen4.png)
-## 8. Initialised a database and seeded the database
+ 8. Initialised a database and seeded the database
 ![photo4](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen5.png)
 Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 ![photo5](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen3.png)
-## Screenshots which include my name:
+ Screenshots which include my name:
 ![PHOTO6](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen6.png)
 [ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/ContosoUniversity)
 # Task 4 MVC Contoso (10 marks)
@@ -114,7 +114,6 @@ My opinion the diagram below illustrates perfectly those concepts:
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
 
 # Question 7 (2 mark): 
 
