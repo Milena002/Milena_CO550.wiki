@@ -57,7 +57,7 @@ Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
 
 Provide suitable evidence in the form of screenshots that you have:
 ## 5. Successfully setup the ASP.NET core web app
-![photo1](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen1.png)
+![photo13](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen1.png)
 ## 6. Configured a model
 ![photo2](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen2.png)
 ## 7. Scaffolded the model 
