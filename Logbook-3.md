@@ -56,18 +56,20 @@ Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
 [ASP.NET Core 6.0 Razor Pages Contoso Tutorial ](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/intro?view=aspnetcore-6.0&tabs=visual-studio)
 
 Provide suitable evidence in the form of screenshots that you have:
-5. Successfully setup the ASP.NET core web app
-6. Configured a model
-7. Scaffolded the model 
-8. Initialised a database and seeded the database
-
+## 5. Successfully setup the ASP.NET core web app
+![photo1](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen1.png)
+## 6. Configured a model
+![photo2](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen2.png)
+## 7. Scaffolded the model 
+![photo3](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen4.png)
+## 8. Initialised a database and seeded the database
+![photo4](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen5.png)
 Use test data where the first five student names are people you know.
-
 Screenshot your code and working UI where appropriate
-
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
-
+![photo5](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen3.png)
+## Screenshots which include my name:
+![PHOTO6](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen6.png)
+[ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/ContosoUniversity)
 # Task 4 MVC Contoso (10 marks)
 
 Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
