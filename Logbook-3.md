@@ -78,29 +78,39 @@ Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
 
 Provide suitable evidence in the form of screenshots that you have:
 5. Successfully setup the ASP.NET core web app
+![PHOTO6](https://github.com/Milena002/co550web/blob/main/ContsoUniversityMVC/ContsoUniversityMVC/images/1.png)
+![photo7](https://github.com/Milena002/co550web/blob/main/MvcContosoUniversity/MvcContosoUniversity/images/1.png)
 6. Configured a model
+![PHOTO8](https://github.com/Milena002/co550web/blob/main/MvcContosoUniversity/MvcContosoUniversity/images/2.png)
 7. Scaffolded the model 
+![PHOTO9](https://github.com/Milena002/co550web/blob/main/ContsoUniversityMVC/ContsoUniversityMVC/images/3.png)
 8. Initialised a database and seeded the database 
+![PHOTO10](https://github.com/Milena002/co550web/blob/main/ContsoUniversityMVC/ContsoUniversityMVC/images/5.png)
 
 Use test data where the first five student names are people you know.
-
 Screenshot your code and working UI where appropriate
+(https://github.com/Milena002/co550web/blob/main/ContsoUniversityMVC/ContsoUniversityMVC/images/4.png)
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+## Screenshots which include my name:
+![PHOTO6](https://github.com/Milena002/co550web/blob/main/ContsoUniversityMVC/ContsoUniversityMVC/images/4.png)
+[ A LINK TO MY GITHUB CODE HERE↓] (https://github.com/Milena002/co550web/tree/main/ContsoUniversityMVC)
 
 # Question 5 (1 mark)
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+Entity Framework approach helps us as developers to reduce development time (by providing auto generated code and mapping of databases).
 
 # Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
-- Database First
-- Model First
-- Code First
+- Database First - this concept allows us to reuse/reverse a model from an already existing database. 
+- Model First - this concept allows users to create a new model using the Entity Framework Designer and then later generate a database schema in .edmx file. 
+- Code First - in this approach we are focusing on the domain of application and start creating classes for domain entity rather than design database first and then creating the classes. 
+
+My opinion the diagram below illustrates perfectly those concepts:
+![photo13](https://miro.medium.com/max/1246/0*Nr1oSW8mUaIv_gT7.jpg)
+
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
