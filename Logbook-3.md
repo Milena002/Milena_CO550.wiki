@@ -37,7 +37,7 @@ Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 
 Provide suitable evidence in the form of screenshots that you have:
 ## 1. Created an MVC App
-![photo1] (https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen1.png)
+![photo1](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen1.png)
 ## 2. Added and model
 ![photo1a](https://github.com/Milena002/co550web/blob/main/MvcMovie/MvcMovie/images/screen8.png)
 ## 3. Scaffolded a model
