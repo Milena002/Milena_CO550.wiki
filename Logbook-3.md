@@ -117,6 +117,5 @@ My opinion the diagram below illustrates perfectly those concepts:
 
 # Question 7 (2 mark): 
 
-Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
-
-[INSERT ANSWER HERE]
+Which of the approaches in question 6 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
+From approaches mentioned in question 6 we using  Model First in ASP.NET Razor Pages tutorial.
