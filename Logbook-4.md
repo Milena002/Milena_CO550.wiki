@@ -36,7 +36,8 @@ Provide evidence for the following in the form of screenshots:
 ### Sorting students
 ![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen9.png)
 ![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screenshot10.png)
--	Searching or filtering students
+### Searching or filtering students
+![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen11.png)
 -	Paging the student results
 -	Student statistics page
 
