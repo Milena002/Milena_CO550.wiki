@@ -24,7 +24,7 @@ Overposting is an attack used on websites that use model-binding. It is used to 
 To protect against it are there 3 possible options:
 1. Store ID in state on the server side; 
 2. Encrypt the ID and echo it back in the request;
-3. .Verify a user is authorised to edit the name.
+3. Verify a user is authorised to edit the name.
 
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
