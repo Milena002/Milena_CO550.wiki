@@ -40,9 +40,10 @@ Provide evidence for the following in the form of screenshots:
 ![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen11.png)
 ### Paging the student results
 ![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen12.png)
--	Student statistics page
+### Student statistics page
+![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen13.png)
+[ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/ContosoUniversity)
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
 
 ## Task 5 (20 marks) – Tutorial Work
 
