@@ -22,9 +22,9 @@ Explain what over posting is and how to protect against it.
 ![photo](https://www.peepso.com/wp-content/uploads/2019/09/overposting.png)
 Overposting is an attack used on websites that use model-binding. It is used to set values on the server that a developer did not expect to be set. 
 To protect against it are there 3 possible options:
-1.Store ID in state on the server side.
-2.Encrypt the ID and echo it back in the request.
-3.Verify a user is authorised to edit the name.
+1. Store ID in state on the server side; 
+2. Encrypt the ID and echo it back in the request;
+3. .Verify a user is authorised to edit the name.
 
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
