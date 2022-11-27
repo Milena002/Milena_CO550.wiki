@@ -38,7 +38,8 @@ Provide evidence for the following in the form of screenshots:
 ![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screenshot10.png)
 ### Searching or filtering students
 ![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen11.png)
--	Paging the student results
+### Paging the student results
+![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen12.png)
 -	Student statistics page
 
 [INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
