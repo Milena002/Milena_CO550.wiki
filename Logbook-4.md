@@ -34,6 +34,8 @@ Complete all the steps outlined on the ASP.NET Contoso tutorial third step here:
 Provide evidence for the following in the form of screenshots:
 
 -	Sorting students
+![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen9.png)
+![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screenshot10.png)
 -	Searching or filtering students
 -	Paging the student results
 -	Student statistics page
