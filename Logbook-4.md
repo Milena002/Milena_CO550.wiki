@@ -55,8 +55,8 @@ Provide evidence for the following in the form of screenshots:
 Provide evidence of the following in the form of screenshots:
 
 Migrations:
--	Database successfully dropped
--	Initial migration successfully created
+###	Database successfully dropped and Initial migration successfully created
+![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen14.png)
 
 [Complex Data Models Part 5:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/complex-data-model?view=aspnetcore-6.0&tabs=visual-studio)      
 -	Demonstrate the addition of data annotations on the model
