@@ -66,5 +66,5 @@ Migrations:
 -	Update existing entities and create all new entities specified in tutorial
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
+[!photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen15.png)
 
-[INSERT SCREENSHOTS FOR EACH POINT ABOVE]
