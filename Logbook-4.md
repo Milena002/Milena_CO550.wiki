@@ -7,16 +7,25 @@ Scaffolding is a code generation framework for ASP.NET Web applications. By addi
 ## Task 2 (8 marks) – Showing Related Data
 
 [Part 2, Razor Pages Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/crud?view=aspnetcore-6.0)     
-[Part 2, MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-6.0)
 
 Modify the Student Details page so that it shows the student details together with
-their enrolled course details on the one page/view
+their enrolled course details on the one page/view:
+![photo1](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen8.png)
+![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen7.png)
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+
+[ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/ContosoUniversity)
 
 ## Question 3 (4 marks) Overposting
 
 Explain what over posting is and how to protect against it.
+![photo](https://www.peepso.com/wp-content/uploads/2019/09/overposting.png)
+Overposting is an attack used on websites that use model-binding. It is used to set values on the server that a developer did not expect to be set. 
+To protect against it are there 3 possible options:
+1.Store ID in state on the server side.
+2.Encrypt the ID and echo it back in the request.
+3.Verify a user is authorised to edit the name.
+
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
