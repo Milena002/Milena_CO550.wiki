@@ -67,4 +67,8 @@ Migrations:
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
 ![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen15.png)
-
+![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen16.png)
+![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen17.png)
+![photo] (https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen18.png)
+![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen19.png)
+[ A LINK TO MY GITHUB CODE HERE↓] (https://github.com/Milena002/co550web/tree/main/RAZORContosoUniversity)
