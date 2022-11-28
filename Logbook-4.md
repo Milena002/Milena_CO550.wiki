@@ -69,6 +69,6 @@ Migrations:
 ![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen15.png)
 ![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen16.png)
 ![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen17.png)
-![photo] (https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen18.png)
+![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen18.png)
 ![photo](https://github.com/Milena002/co550web/blob/main/ContosoUniversity/ContosoUniversity/images/screen19.png)
-[ A LINK TO MY GITHUB CODE HERE↓] (https://github.com/Milena002/co550web/tree/main/RAZORContosoUniversity)
+[ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/RAZORContosoUniversity)
