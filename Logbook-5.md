@@ -4,7 +4,7 @@
  
 Research and explain two advantages of using Blazor over ASP.NET MVC or Razor Pages
 
-[INSERT ANSWER HERE]
+Blazor is a .NET framework that is a newer alternative of ASP.NET MVC or Razor Pages. Helps developers reutilize them existent .NET to create well, creative and interactive Web Applications with C#. In many aspects reduce the use of Javascript. Blazor is based on a [single-page app (SPA) framework] for building interactive client-side web apps with .NET. Blazor WebAssembly uses open web standards without plugins or recompiling code into other languages. Blazor WebAssembly works in all modern web browsers, including mobile browsers.
 
 ## Task 2 (16 marks) – Blazor Components
 
