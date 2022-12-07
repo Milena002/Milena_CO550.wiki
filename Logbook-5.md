@@ -28,8 +28,8 @@ You may use Products the same as those used in your team project.
 ![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/11.png)
 8. Increase/Decrease the quantities of a Shopping Cart Item
 ![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/10.png)
-[ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/logbook3/tree/main/BlazorAppM)
- ## MAIN YOUR SCREENSHOTS HERE↓
+## [ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/logbook3/tree/main/BlazorAppM)
+ ## MAIN SCREENSHOTS HERE↓
 The products listed must be unique to yourself
 1. Product List Screen Shot
 ![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/screen1.png)
