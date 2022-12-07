@@ -13,16 +13,25 @@ Create a new Blazor Server project and add the following features.
 You may use Products the same as those used in your team project.
 
 1. A Product Model
+![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/4.png)
 2. A Product Service
+![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/3.png)
 3. A Product List Razor Component
+![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/5.png)
 4. A Product View Razor Component
+![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/7.png)
 5. A Shopping Cart Service
+![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/8.png)
 6. A Shopping Cart List Razor Component
+![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/10.png)
 7. A Shopping Item Razor Component
+![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/11.png)
 8. Increase/Decrease the quantities of a Shopping Cart Item
-
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOTS HERE]
-
+![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/10.png)
+[ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/logbook3/tree/main/BlazorAppM)
+ ## MAIN YOUR SCREENSHOTS HERE↓
 The products listed must be unique to yourself
 1. Product List Screen Shot
+![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/screen1.png)
 2. Shopping Cart Screen Shot
+![photo](https://github.com/Milena002/logbook3/blob/main/BlazorAppM/BlazorAppM/images/screen2.png)
