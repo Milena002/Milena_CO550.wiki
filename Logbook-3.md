@@ -93,7 +93,7 @@ Screenshot your code and working UI where appropriate
 
 ## Screenshots which include my name:
 ![PHOTO6](https://github.com/Milena002/co550web/blob/main/ContsoUniversityMVC/ContsoUniversityMVC/images/4.png)
-[ A LINK TO MY GITHUB CODE HERE↓] (https://github.com/Milena002/co550web/tree/main/ContsoUniversityMVC)
+[ A LINK TO MY GITHUB CODE HERE↓](https://github.com/Milena002/co550web/tree/main/ContsoUniversityMVC)
 
 # Question 5 (1 mark)
 
