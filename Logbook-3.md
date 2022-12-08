@@ -89,7 +89,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
-(https://github.com/Milena002/co550web/blob/main/ContsoUniversityMVC/ContsoUniversityMVC/images/4.png)
+![photo](https://github.com/Milena002/co550web/blob/main/ContsoUniversityMVC/ContsoUniversityMVC/images/4.png)
 
 ## Screenshots which include my name:
 ![PHOTO6](https://github.com/Milena002/co550web/blob/main/ContsoUniversityMVC/ContsoUniversityMVC/images/4.png)
